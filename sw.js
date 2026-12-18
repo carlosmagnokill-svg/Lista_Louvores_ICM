@@ -1,4 +1,4 @@
-const CACHE_NAME = "lista-louvores-icm-v1.3.10";
+const CACHE_NAME = "lista-louvores-icm-v1.4.0";
 
 const CORE_FILES = [
   "./",
@@ -8,7 +8,9 @@ const CORE_FILES = [
   "./icon-512.png",
   "./Coletânea Padrão.xlsx",
   "./Coletânea Cias.xlsx",
-  "./Coletânea Avulsos.xlsx"
+  "./Coletânea Avulsos.xlsx",
+  "./Coletânea Padrão - 2026.xlsx",
+  "./Coletânea Avulsos - 2026.xlsx"
 ];
 
 self.addEventListener("install", (event) => {
